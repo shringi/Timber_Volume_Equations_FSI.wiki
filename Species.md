@@ -1,5 +1,5 @@
 # The list of species
 
-* [[Abies-densa|Abies densa]]
-* [[Abies-Pindrow|Abies pindrow]]
-* [[Abies-smithiana|Abies smithiana]]
+* [[Abies densa|Abies densa]]
+* [[Abies pindrow|Abies pindrow]]
+* [[Abies smithiana|Abies smithiana]]
