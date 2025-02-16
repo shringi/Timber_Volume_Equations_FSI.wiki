@@ -3,3 +3,4 @@
 * [[Abies densa|Abies densa]]
 * [[Abies pindrow|Abies pindrow]]
 * [[Abies smithiana|Abies smithiana]]
+* [[Acacia catechu|Acacia catechu]]
