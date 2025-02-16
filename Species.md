@@ -1,2 +1,4 @@
-# List of species.
-* [[Abies densa|Abies densa]]
+# The list of species
+
+* [[Abies-densa|Abies densa]]
+* [[Abies-Pindrow|Abies pindrow]]
