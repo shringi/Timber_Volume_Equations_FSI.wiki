@@ -15,3 +15,10 @@ Found chiefly in Sikkim, West Bengal and Assam.
 ### Var. Sundra (Chundra)
 
 Found chiefly in the penninsular India.
+
+Khair occurs on a variety of geological formations and soils, though it thrives best on porous alluvium composed of sand and shingle. Along with Sissoo, it forms the first tree association to colonise freshly formed islands in river beds and on freshly deposited sandy or gravelly alluvial soil along the banks of rivers. It grows also on black cotton soil. It occurs in localities where the normal rainfall varies from 50-220 cm. In its natural habitat, the absolute maximum shade temperature varies from 40-49&deg;C, and the absolute minimum from -1&deg;C to 13&deg;C.
+
+Khair is a strong light demander, it is frost hardy, xerophilous in character, good coppicer and produces root suckers. It withstands fire considerably.
+
+The leaves are used as fodder. Cutch wood is used for the production of cutch and Katha. The timber has a variety of uses. e.g. house construction, agricultural implements etc. The bark sometimes used for tanning. Khair is a very good host plant for lac. The bark and flowers have medicinal uses.
+
