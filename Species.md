@@ -1,2 +1,2 @@
 # List of species.
-* [[Abies densa]]
+* [[Abies densa|Abies densa]]
