@@ -1,0 +1,5 @@
+# Adina cordifolia
+
+## General description of the species
+
+It is commonly called Haldu and is a large deciduous tree with a large dark green crown, erect trunk and horizontal branches, attaining a height upto 40 m. It occurs scattered in the deciduous forests throughout the greater part of India except the arid regions of Rajasthan. It grows well on loams, both clayey and sandy and poorly on stiff clay. In its natural habitat, the absolute maximum shade temperature varies from 38&deg;C to 50&deg;C and the absolute minimum from 3&deg;C to 15&deg;C. The rainfall ranges from 90 to 400 cm. The tree is associated with a number of important commercial timber trees, e.g., Teak, Sal, Semal, Gamari, Laurel, Kindal, Rosewood, Bijasal, Benteak etc. This species is a strong light demander, fairly resistant to fire, drought and frost and coppices readily. The timber of Haldu is used for furniture, building, agricultural implements, railways carriages etc.
