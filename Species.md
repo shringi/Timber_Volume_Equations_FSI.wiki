@@ -10,3 +10,4 @@
 * [[Adina cordifolia|Adina cordifolia]]
 * [[Adina oligocephala|Adina oligocephala]]
 * [[Aesculus indica|Aesculus indica]]
+* [[Ailanthus grandis|Ailanthus grandis]]
