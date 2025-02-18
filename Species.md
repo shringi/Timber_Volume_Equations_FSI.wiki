@@ -11,3 +11,4 @@
 * [[Adina oligocephala|Adina oligocephala]]
 * [[Aesculus indica|Aesculus indica]]
 * [[Ailanthus grandis|Ailanthus grandis]]
+* [[Albizia lebbeck|Albizia lebbeck]]
