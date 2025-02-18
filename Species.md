@@ -9,3 +9,4 @@
 * [[Acrocarpus fraxinifolius|Acrocarpus fraxinifolius]]
 * [[Adina cordifolia|Adina cordifolia]]
 * [[Adina oligocephala|Adina oligocephala]]
+* [[Aesculus indica|Aesculus indica]]
