@@ -12,3 +12,4 @@
 * [[Aesculus indica|Aesculus indica]]
 * [[Ailanthus grandis|Ailanthus grandis]]
 * [[Albizia lebbeck|Albizia lebbeck]]
+* [[Albizia lucida|Albizia lucida]]
