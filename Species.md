@@ -15,3 +15,5 @@
 * [[Albizia lucida|Albizia lucida]]
 * [[Albizia procera|Albizia procera]]
 * [[Albizia stipulata|Albizia stipulata]]
+* [[Alnus nepalensis|Alnus nepalensis]]
+
