@@ -1,0 +1,5 @@
+# Albizia procera
+
+## General description of the species
+
+Commonly called White Siris. It is a large tree with a long clean bole, often branching at a considerable height and forming a somewhat light crown. Bark smooth yellowish or greenish grey, exfoliating in thin flakes, red inside. The species occurs throughout the sub-Himalayan tract, common from the Yamuna eastwards, Assam, Bengal, Chhota-Nagpur, the Indian peninsula, Burma and the Andamans. The tree is found most commonly on alluvial ground along streams and in moist, even swampy places; it is particularly common in low- lying moist savannahs, as in the Duars of Bengal and Assam and elsewhere, in such places it is often gregarious. The clean light-coloured boles being very conspicuous. In its natural habitat the absolute maximum shade temperature varies from 37&deg;C to 46&deg;C, the absolute minimum from -1&deg;C to 18&deg;C and the normal rainfall from 100 cm to 500 cm. The tree is a light demander, drought resistant and produces root suckers. The sapwood is large, whitish, the heartwood brown with streaks of darker or lighter colour, used for houseposts, agricultural implements etc.
