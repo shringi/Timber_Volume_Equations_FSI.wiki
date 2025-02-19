@@ -14,3 +14,4 @@
 * [[Albizia lebbeck|Albizia lebbeck]]
 * [[Albizia lucida|Albizia lucida]]
 * [[Albizia procera|Albizia procera]]
+* [[Albizia stipulata|Albizia stipulata]]
