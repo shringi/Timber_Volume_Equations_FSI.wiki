@@ -18,4 +18,6 @@
 * [[Alnus nepalensis|Alnus nepalensis]]
 * [[Alnus species|Alnus species]]
 * [[Altingia excelsa|Altingia excelsa]]
+* [[Amoora wallichii|Amoora wallichii]]
+
 
