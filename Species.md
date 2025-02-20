@@ -17,4 +17,5 @@
 * [[Albizia stipulata|Albizia stipulata]]
 * [[Alnus nepalensis|Alnus nepalensis]]
 * [[Alnus species|Alnus species]]
+* [[Altingia excelsa|Altingia excelsa]]
 
