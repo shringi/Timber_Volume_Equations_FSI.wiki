@@ -21,6 +21,7 @@
 * [[Amoora wallichii|Amoora wallichii]]
 * [[Amoora rohituka|Amoora rohituka]]
 * [[Anogeissus latifolia|Anogeissus latifolia]]
+* [[Anogeissus pendula|Anogeissus pendula]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
