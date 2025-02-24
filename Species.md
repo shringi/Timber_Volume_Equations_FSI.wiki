@@ -26,6 +26,7 @@
 * [[Artocarpus chaplasha|Artocarpus chaplasha]]
 * [[Artocarpus hirsuta|Artocarpus hirsuta]]
 * [[Artocarpus lakoocha|Artocarpus lakoocha]]
+* [[Bauhinia species|Bauhinia species]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
