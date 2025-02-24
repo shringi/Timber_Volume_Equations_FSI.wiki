@@ -25,6 +25,7 @@
 * [[Anthocephalus cadamba|Anthocephalus cadamba]]
 * [[Artocarpus chaplasha|Artocarpus chaplasha]]
 * [[Artocarpus hirsuta|Artocarpus hirsuta]]
+* [[Artocarpus lakoocha|Artocarpus lakoocha]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
