@@ -1,0 +1,5 @@
+# Bischofia javanica
+
+## General description of the species
+
+A deciduous tree. Bark rough, dark grey with a brown tinge, exfoliating in angular scales. Wood red, rough, moderately hard, heartwood darker, having a strong scent of vinegar when fresh cut. Pores moderately sized to large. It is found in lower Himalaya up to 1200 m and sub-Himalayan tract, from the Yamuna eastwards in West Bengal and Assam and in Western Ghats from North Kanara southwards. A characteristic tree of shady ravines, of swamps and river-banks and of valleys in the hills, but it is also often found on hillsides on the damper aspects The growth is fast, sometimes as fast as 4 rings per inch of radius. It has a large and dense crown of rather dark foliage. The wood is of good quality and is largely used in Assam for bridges and other constructions. Although above ground, it warps and cracks and white ants attack it, in wet ground or under water, it is almost imperishable, so that it is particularly suited for pile foundations and railway sleepers.
