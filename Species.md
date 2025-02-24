@@ -27,6 +27,7 @@
 * [[Artocarpus hirsuta|Artocarpus hirsuta]]
 * [[Artocarpus lakoocha|Artocarpus lakoocha]]
 * [[Bauhinia species|Bauhinia species]]
+* [[Beilschmiedia roxburghiana|Beilschmiedia roxburghiana]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
