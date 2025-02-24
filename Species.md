@@ -31,6 +31,7 @@
 * [[Beilschemedia species|Beilschemedia species]]
 * [[Betula alnoides|Betula alnoides]]
 * [[Betula utilis|Betula utilis]]
+* [[Betula species|Betula species]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
