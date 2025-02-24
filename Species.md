@@ -20,6 +20,7 @@
 * [[Altingia excelsa|Altingia excelsa]]
 * [[Amoora wallichii|Amoora wallichii]]
 * [[Amoora rohituka|Amoora rohituka]]
+* [[Anogeissus latifolia|Anogeissus latifolia]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
