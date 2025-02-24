@@ -24,6 +24,7 @@
 * [[Anogeissus pendula|Anogeissus pendula]]
 * [[Anthocephalus cadamba|Anthocephalus cadamba]]
 * [[Artocarpus chaplasha|Artocarpus chaplasha]]
+* [[Artocarpus hirsuta|Artocarpus hirsuta]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
