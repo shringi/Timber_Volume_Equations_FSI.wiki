@@ -30,6 +30,7 @@
 * [[Beilschmiedia roxburghiana|Beilschmiedia roxburghiana]]
 * [[Beilschemedia species|Beilschemedia species]]
 * [[Betula alnoides|Betula alnoides]]
+* [[Betula utilis|Betula utilis]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
