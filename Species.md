@@ -22,7 +22,8 @@
 * [[Amoora rohituka|Amoora rohituka]]
 * [[Anogeissus latifolia|Anogeissus latifolia]]
 * [[Anogeissus pendula|Anogeissus pendula]]
-* [[Anthocephalus cadamba]Anthocephalus cadamba]]
+* [[Anthocephalus cadamba|Anthocephalus cadamba]]
+* [[Artocarpus chaplasha|Artocarpus chaplasha]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
