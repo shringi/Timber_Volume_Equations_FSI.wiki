@@ -29,6 +29,7 @@
 * [[Bauhinia species|Bauhinia species]]
 * [[Beilschmiedia roxburghiana|Beilschmiedia roxburghiana]]
 * [[Beilschemedia species|Beilschemedia species]]
+* [[Betula alnoides|Betula alnoides]]
 
 * [[Bombax ceiba|Bombax ceiba]]
 
