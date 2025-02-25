@@ -35,4 +35,5 @@
 * [[Bischofia javanica|Bischofia javanica]]
 * [[Bombax ceiba|Bombax ceiba]]
 * [[Boswelia serrata|Boswelia serrata]]
+* [[Bridelia retusa|Bridelia retusa]]
 
