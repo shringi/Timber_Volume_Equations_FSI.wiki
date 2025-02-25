@@ -34,4 +34,5 @@
 * [[Betula species|Betula species]]
 * [[Bischofia javanica|Bischofia javanica]]
 * [[Bombax ceiba|Bombax ceiba]]
+* [[Boswelia serrata|Boswelia serrata]]
 
