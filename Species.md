@@ -37,5 +37,6 @@
 * [[Bombax insigne|Bombax insigne]]
 * [[Boswelia serrata|Boswelia serrata]]
 * [[Bridelia retusa|Bridelia retusa]]
+* [[Broussonetia papyrifera|Broussonetia papyrifera]]
 
 
