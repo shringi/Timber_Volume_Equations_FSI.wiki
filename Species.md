@@ -38,5 +38,6 @@
 * [[Boswelia serrata|Boswelia serrata]]
 * [[Bridelia retusa|Bridelia retusa]]
 * [[Broussonetia papyrifera|Broussonetia papyrifera]]
+* [[Buchanania angustifolia|Buchanania angustifolia]]
 
 
