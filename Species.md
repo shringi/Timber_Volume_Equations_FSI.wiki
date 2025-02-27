@@ -39,5 +39,6 @@
 * [[Bridelia retusa|Bridelia retusa]]
 * [[Broussonetia papyrifera|Broussonetia papyrifera]]
 * [[Buchanania angustifolia|Buchanania angustifolia]]
+* [[Buchanania latifolia|Buchanania latifolia]]
 
 
