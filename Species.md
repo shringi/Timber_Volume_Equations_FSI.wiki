@@ -49,3 +49,4 @@
 * [[Cassia fistula|Cassia fistula]]
 * [[Cassia siamea|Cassia siamea]]
 * [[Castanopsis hystrix|Castanopsis hystrix]]
+* [[Castanopsis indica|Castanopsis indica]]
