@@ -1,4 +1,4 @@
-# Castanopsis hystrix
+# Castanopsis indica
 
 ## General description of the species
 
