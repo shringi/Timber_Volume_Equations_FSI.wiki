@@ -42,5 +42,5 @@
 * [[Buchanania latifolia|Buchanania latifolia]]
 * [[Callicarpa species|Callicarpa species]]
 * [[Calophyllum inophyllum|Calophyllum inophyllum]]
-
+* [[Canarium euphyllum|Canarium euphyllum]]
 
