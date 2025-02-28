@@ -41,5 +41,6 @@
 * [[Buchanania angustifolia|Buchanania angustifolia]]
 * [[Buchanania latifolia|Buchanania latifolia]]
 * [[Callicarpa species|Callicarpa species]]
+* [[Calophyllum inophyllum|Calophyllum inophyllum]]
 
 
