@@ -43,4 +43,5 @@
 * [[Callicarpa species|Callicarpa species]]
 * [[Calophyllum inophyllum|Calophyllum inophyllum]]
 * [[Canarium euphyllum|Canarium euphyllum]]
+* [[Canarium strictum|Canarium strictum]]
 
