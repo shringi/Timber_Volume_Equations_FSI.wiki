@@ -44,4 +44,5 @@
 * [[Calophyllum inophyllum|Calophyllum inophyllum]]
 * [[Canarium euphyllum|Canarium euphyllum]]
 * [[Canarium strictum|Canarium strictum]]
+* [[Canarium species|Canarium species]]
 
