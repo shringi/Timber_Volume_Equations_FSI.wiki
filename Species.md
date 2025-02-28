@@ -48,3 +48,4 @@
 * [[Careya arborea|Careya arborea]]
 * [[Cassia fistula|Cassia fistula]]
 * [[Cassia siamea|Cassia siamea]]
+* [[Castanopsis hystrix|Castanopsis hystrix]]
