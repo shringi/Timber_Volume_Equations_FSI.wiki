@@ -54,5 +54,4 @@
 * [[Cedrus deodara|Cedrus deodara]]
 * [[Chloroxylon swietenia|Chloroxylon swietenia]]
 * [[Chukrasia tabularis|Chukrasia tabularis]]
-
-
+* [[Cinnamomum cecidodaphne|Cinnamomum cecidodaphne]]
