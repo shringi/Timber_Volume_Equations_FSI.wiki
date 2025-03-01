@@ -53,4 +53,6 @@
 * [[Castanopsis species|Castanopsis species]]
 * [[Cedrus deodara|Cedrus deodara]]
 * [[Chloroxylon swietenia|Chloroxylon swietenia]]
+* [[Chukrasia tabularis|Chukrasia tabularis]]
+
 
