@@ -51,4 +51,5 @@
 * [[Castanopsis hystrix|Castanopsis hystrix]]
 * [[Castanopsis indica|Castanopsis indica]]
 * [[Castanopsis species|Castanopsis species]]
+* [[Cedrus deodara|Cedrus deodara]]
 
