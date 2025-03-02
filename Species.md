@@ -58,3 +58,4 @@
 * [[Cinnamomum tamala|Cinnamomum tamala]]
 * [[Cinnamomum zeylanicum|Cinnamomum zeylanicum]]
 * [[Cleistanthus collinus|Cleistanthus collinus]]
+* [[Cochlospermum gossypium|Cochlospermum gossypium]]
