@@ -60,3 +60,4 @@
 * [[Cleistanthus collinus|Cleistanthus collinus]]
 * [[Cochlospermum gossypium|Cochlospermum gossypium]]
 * [[Cryptomeria japonica|Cryptomeria japonica]]
+* [[Cryptomeria paniculata|Cryptomeria paniculata]]
