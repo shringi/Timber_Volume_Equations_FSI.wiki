@@ -57,3 +57,4 @@
 * [[Cinnamomum cecidodaphne|Cinnamomum cecidodaphne]]
 * [[Cinnamomum tamala|Cinnamomum tamala]]
 * [[Cinnamomum zeylanicum|Cinnamomum zeylanicum]]
+* [[Cleistanthus collinus|Cleistanthus collinus]]
