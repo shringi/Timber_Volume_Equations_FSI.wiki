@@ -61,3 +61,4 @@
 * [[Cochlospermum gossypium|Cochlospermum gossypium]]
 * [[Cryptomeria japonica|Cryptomeria japonica]]
 * [[Cryptomeria paniculata|Cryptomeria paniculata]]
+* [[Cyclostemon assamicus|Cyclostemon assamicus]]
