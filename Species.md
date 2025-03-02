@@ -59,3 +59,4 @@
 * [[Cinnamomum zeylanicum|Cinnamomum zeylanicum]]
 * [[Cleistanthus collinus|Cleistanthus collinus]]
 * [[Cochlospermum gossypium|Cochlospermum gossypium]]
+* [[Cryptomeria japonica|Cryptomeria japonica]]
