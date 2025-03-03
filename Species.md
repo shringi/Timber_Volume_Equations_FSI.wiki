@@ -66,3 +66,4 @@
 * [[Dalbergia sissoo|Dalbergia sissoo]]
 * [[Dillenia pentagyna|Dillenia pentagyna]]
 * [[Dillenia indica|Dillenia indica]]
+* [[Diospyros melanoxylon|Diospyros melanoxylon]]
