@@ -69,3 +69,4 @@
 * [[Diospyros melanoxylon|Diospyros melanoxylon]]
 * [[Diploknema butyracea|Diploknema butyracea]]
 * [[Diospyros malabarica|Diospyros malabarica]]
+* [[Diospyros species|Diospyros species]]
