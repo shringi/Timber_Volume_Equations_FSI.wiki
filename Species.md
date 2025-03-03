@@ -65,3 +65,4 @@
 * [[Dalbergia latifolia|Dalbergia latifolia]]
 * [[Dalbergia sissoo|Dalbergia sissoo]]
 * [[Dillenia pentagyna|Dillenia pentagyna]]
+* [[Dillenia indica|Dillenia indica]]
