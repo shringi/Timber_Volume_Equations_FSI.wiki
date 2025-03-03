@@ -68,3 +68,4 @@
 * [[Dillenia indica|Dillenia indica]]
 * [[Diospyros melanoxylon|Diospyros melanoxylon]]
 * [[Diploknema butyracea|Diploknema butyracea]]
+* [[Diospyros malabarica|Diospyros malabarica]]
