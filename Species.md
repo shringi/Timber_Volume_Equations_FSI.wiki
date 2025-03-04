@@ -70,3 +70,4 @@
 * [[Diploknema butyracea|Diploknema butyracea]]
 * [[Diospyros malabarica|Diospyros malabarica]]
 * [[Diospyros species|Diospyros species]]
+* [[Dipterocarpus turbinatus|Dipterocarpus turbinatus]]
