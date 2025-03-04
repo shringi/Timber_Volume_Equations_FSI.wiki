@@ -71,3 +71,4 @@
 * [[Diospyros malabarica|Diospyros malabarica]]
 * [[Diospyros species|Diospyros species]]
 * [[Dipterocarpus turbinatus|Dipterocarpus turbinatus]]
+* [[Dipterocarpus macrocarpus|Dipterocarpus macrocarpus]]
